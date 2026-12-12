@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Course | *[Course name / code]* |
-| Instructor | *[Instructor name]* |
-| Team members | *[Name 1 - ID]*, *[Name 2 - ID]*, *[Name 3 - ID]* |
+| Course | *Design Patterns* |
+| Instructor | *DR/Marwa* |
+| Team members | *Waleed Abdelhamed - 192200360*, *Ruqayah Amro - 192200367*, *Mariam Ahmed - 192200346*, *Mohamed Samir - 192200355* |
 | Language / Standard | C++17 |
 | Build system | CMake 3.10+ |
 | Date | December 2026 |
