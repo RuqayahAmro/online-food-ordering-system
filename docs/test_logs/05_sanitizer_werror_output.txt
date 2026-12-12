@@ -1,0 +1,14 @@
+$ cmake -S . -B /tmp/asan -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CXX_FLAGS="-fsanitize=address,undefined -fno-omit-frame-pointer -Werror"
+-- Build files have been written to: /tmp/asan
+$ cmake --build /tmp/asan
+[ 83%] Built target food_ordering_core
+[ 95%] Built target FoodOrderingApp
+[100%] Built target FoodOrderingTests
+$ /tmp/asan/FoodOrderingTests
+========================================
+Total: 41 | Passed: 41 | Failed: 0
+========================================
+exit code: 0
+sanitizer reports found: 0
+$ /tmp/asan/FoodOrderingApp --echo < tests/scripts/demo_edge_cases.txt
+exit code: 0, sanitizer reports found: 0

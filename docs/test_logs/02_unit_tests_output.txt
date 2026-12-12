@@ -1,0 +1,47 @@
+Running 41 tests...
+
+[PASS] T01 Decorator: Burger creation (description and base price)
+[PASS] T02 Decorator: Pizza creation (description and base price)
+[PASS] T03 Decorator: adding one decorator (Burger + Cheese)
+[PASS] T04 Decorator: each decorator adds its own name and price
+[PASS] T05 Decorator: combining Cheese + Sauce + Drink on a Pizza
+[PASS] T06 Decorator edge case: adding the same extra twice (double cheese)
+[PASS] T07 Decorator: itemised breakdown always sums to the total price
+[PASS] T08 Decorator edge case: wrapping a null meal throws invalid_argument
+[PASS] T09 Order: total price equals the decorated meal price
+[PASS] T10 Order edge case: creating an order without a meal throws
+[PASS] T11 Strategy: card payment succeeds and masks the card number
+[PASS] T12 Strategy edge case: invalid card numbers are rejected
+[PASS] T13 Strategy: cash on delivery payment succeeds
+[PASS] T14 Strategy: wallet payment succeeds and deducts the balance
+[PASS] T15 Strategy edge case: wallet with insufficient balance fails safely
+[PASS] T16 Strategy edge case: wallet requires an ID and a non-negative balance
+[PASS] T17 Strategy: Order works with every strategy through the same interface
+[PASS] T18 Strategy: switching the payment method before paying
+[PASS] T19 Strategy edge case: paying twice is rejected and charges only once
+[PASS] T20 Strategy edge case: paying without a payment method throws
+[PASS] T21 Strategy edge case: changing the payment method after paying throws
+[PASS] T22 Strategy: failed payment can be retried with another method
+[PASS] T23 State: a new order starts in 'Placed'
+[PASS] T24 State: successful transitions Placed -> Preparing -> Out for Delivery -> Delivered
+[PASS] T25 State edge case: cannot start preparing before payment
+[PASS] T26 State edge case: delivering before preparation is rejected
+[PASS] T27 State edge case: skipping a step or going backwards is rejected
+[PASS] T28 State edge case: tracking an already delivered order is rejected
+[PASS] T29 State: rejection message explains the current status and next step
+[PASS] T30 Observer: customer receives every status change
+[PASS] T31 Observer: kitchen receives every status change with old and new status
+[PASS] T32 Observer: customer and kitchen are both notified on one transition
+[PASS] T33 Observer: no notification is sent for a rejected transition
+[PASS] T34 Observer: a detached observer stops receiving notifications
+[PASS] T35 Observer edge case: null observer rejected, duplicate attach ignored
+[PASS] T36 Integration: Decorator + Strategy + State + Observer in one order
+[PASS] T37 Console edge case: invalid menu options are rejected and re-asked
+[PASS] T38 Console integration: full customer journey through the menus
+[PASS] T39 Console edge cases: actions in the wrong order are refused politely
+[PASS] T40 Console: failed wallet payment, then retry with card
+[PASS] T41 Console edge case: unexpected end of input closes the app gracefully
+
+========================================
+Total: 41 | Passed: 41 | Failed: 0
+========================================

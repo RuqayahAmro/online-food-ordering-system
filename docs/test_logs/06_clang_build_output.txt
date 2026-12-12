@@ -1,0 +1,12 @@
+$ CXX=clang++ cmake -S . -B /tmp/clangb -DCMAKE_CXX_FLAGS="-Werror"
+-- The CXX compiler identification is Clang 18.1.3
+-- Build files have been written to: /tmp/clangb
+$ cmake --build /tmp/clangb
+[ 83%] Built target food_ordering_core
+[ 95%] Built target FoodOrderingApp
+[100%] Built target FoodOrderingTests
+$ /tmp/clangb/FoodOrderingTests
+========================================
+Total: 41 | Passed: 41 | Failed: 0
+========================================
+exit code: 0

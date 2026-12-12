@@ -1,0 +1,38 @@
+$ cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/claude/OnlineFoodOrderingSystem/build
+$ cmake --build build
+[  4%] Building CXX object CMakeFiles/food_ordering_core.dir/src/Burger.cpp.o
+[  8%] Building CXX object CMakeFiles/food_ordering_core.dir/src/Pizza.cpp.o
+[ 12%] Building CXX object CMakeFiles/food_ordering_core.dir/src/MealDecorator.cpp.o
+[ 16%] Building CXX object CMakeFiles/food_ordering_core.dir/src/CheeseDecorator.cpp.o
+[ 20%] Building CXX object CMakeFiles/food_ordering_core.dir/src/SauceDecorator.cpp.o
+[ 25%] Building CXX object CMakeFiles/food_ordering_core.dir/src/DrinkDecorator.cpp.o
+[ 29%] Building CXX object CMakeFiles/food_ordering_core.dir/src/Formatting.cpp.o
+[ 33%] Building CXX object CMakeFiles/food_ordering_core.dir/src/CardPayment.cpp.o
+[ 37%] Building CXX object CMakeFiles/food_ordering_core.dir/src/CashPayment.cpp.o
+[ 41%] Building CXX object CMakeFiles/food_ordering_core.dir/src/WalletPayment.cpp.o
+[ 45%] Building CXX object CMakeFiles/food_ordering_core.dir/src/OrderState.cpp.o
+[ 50%] Building CXX object CMakeFiles/food_ordering_core.dir/src/PlacedState.cpp.o
+[ 54%] Building CXX object CMakeFiles/food_ordering_core.dir/src/PreparingState.cpp.o
+[ 58%] Building CXX object CMakeFiles/food_ordering_core.dir/src/OutForDeliveryState.cpp.o
+[ 62%] Building CXX object CMakeFiles/food_ordering_core.dir/src/DeliveredState.cpp.o
+[ 66%] Building CXX object CMakeFiles/food_ordering_core.dir/src/CustomerObserver.cpp.o
+[ 70%] Building CXX object CMakeFiles/food_ordering_core.dir/src/KitchenObserver.cpp.o
+[ 75%] Building CXX object CMakeFiles/food_ordering_core.dir/src/Order.cpp.o
+[ 79%] Building CXX object CMakeFiles/food_ordering_core.dir/src/ConsoleApp.cpp.o
+[ 83%] Linking CXX static library libfood_ordering_core.a
+[ 83%] Built target food_ordering_core
+[ 87%] Building CXX object CMakeFiles/FoodOrderingApp.dir/src/main.cpp.o
+[ 91%] Linking CXX executable FoodOrderingApp
+[ 91%] Built target FoodOrderingApp
+[ 95%] Building CXX object CMakeFiles/FoodOrderingTests.dir/tests/test_main.cpp.o
+[100%] Linking CXX executable FoodOrderingTests
+[100%] Built target FoodOrderingTests

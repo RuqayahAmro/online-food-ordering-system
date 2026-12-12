@@ -1,0 +1,8 @@
+/build/
+/cmake-build-*/
+/CMakeUserPresets.json
+/.vs/
+*.user
+*.suo
+.DS_Store
+Thumbs.db

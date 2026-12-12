@@ -1,0 +1,234 @@
+==================================================
+     Welcome to Online Food Ordering System
+==================================================
+Please enter your name: Demo Customer
+Hello, Demo Customer! Let's build your order.
+
+================ MAIN MENU ================
+No meal selected yet.
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 1
+
+--- Choose Meal ---
+  1. Burger ($8.50)
+  2. Pizza  ($10.00)
+  0. Back
+Your choice: 2
+  Selected: Pizza - $10.00
+
+================ MAIN MENU ================
+Meal in progress: Pizza | Subtotal: $10.00 | Payment: not selected
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 2
+
+--- Customize Meal ---
+Current: Pizza | Subtotal: $10.00
+  1. Add Cheese (+$1.50)
+  2. Add Sauce  (+$0.75)
+  3. Add Drink  (+$2.00)
+  4. Finish Customization
+Your choice: 1
+  Added Extra Cheese.
+
+--- Customize Meal ---
+Current: Pizza + Extra Cheese | Subtotal: $11.50
+  1. Add Cheese (+$1.50)
+  2. Add Sauce  (+$0.75)
+  3. Add Drink  (+$2.00)
+  4. Finish Customization
+Your choice: 2
+  Added Extra Sauce.
+
+--- Customize Meal ---
+Current: Pizza + Extra Cheese + Extra Sauce | Subtotal: $12.25
+  1. Add Cheese (+$1.50)
+  2. Add Sauce  (+$0.75)
+  3. Add Drink  (+$2.00)
+  4. Finish Customization
+Your choice: 3
+  Added Drink.
+
+--- Customize Meal ---
+Current: Pizza + Extra Cheese + Extra Sauce + Drink | Subtotal: $14.25
+  1. Add Cheese (+$1.50)
+  2. Add Sauce  (+$0.75)
+  3. Add Drink  (+$2.00)
+  4. Finish Customization
+Your choice: 4
+  Customization finished: Pizza + Extra Cheese + Extra Sauce + Drink = $14.25
+
+================ MAIN MENU ================
+Meal in progress: Pizza + Extra Cheese + Extra Sauce + Drink | Subtotal: $14.25 | Payment: not selected
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 3
+
+--- Select Payment Method ---
+  1. Credit/Debit Card
+  2. Cash on Delivery
+  3. Digital Wallet
+  0. Back
+Your choice: 1
+Enter a 16-digit card number (simulated, e.g. 4242424242424242): 4242 4242 4242 4242
+  Payment method selected: Credit/Debit Card
+
+================ MAIN MENU ================
+Meal in progress: Pizza + Extra Cheese + Extra Sauce + Drink | Subtotal: $14.25 | Payment: Credit/Debit Card
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 5
+
+------------- ORDER PREVIEW (not confirmed) -------------
+Meal           : Pizza + Extra Cheese + Extra Sauce + Drink
+    Pizza                         $10.00
+    + Extra Cheese                 $1.50
+    + Extra Sauce                  $0.75
+    + Drink                        $2.00
+    ------------------------------------
+    TOTAL                         $14.25
+Payment method : Credit/Debit Card
+Order status   : Not confirmed yet (use option 4)
+--------------------------------------------------------
+
+================ MAIN MENU ================
+Meal in progress: Pizza + Extra Cheese + Extra Sauce + Drink | Subtotal: $14.25 | Payment: Credit/Debit Card
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 4
+  Order #1001 created for Demo Customer: Pizza + Extra Cheese + Extra Sauce + Drink | Total: $14.25 | Status: Placed
+  Subscribed to status updates: Customer and Kitchen.
+  Processing payment of $14.25 via Credit/Debit Card...
+  [Payment OK] Card **** **** **** 4242 was charged $14.25. Payment approved (simulated).
+  Order #1001 is placed and paid. Use option 6 to track it.
+
+================ MAIN MENU ================
+Current order: #1001 | Pizza + Extra Cheese + Extra Sauce + Drink | Status: Placed | PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 6
+
+--- Track Order #1001 ---
+Current status: Placed
+Next valid step: move to 'Preparing' (requires a completed payment).
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 1
+  [Notification -> Customer] Hi Demo Customer, your order #1001 (Pizza + Extra Cheese + Extra Sauce + Drink) is now 'Preparing'.
+  [Notification -> Kitchen ] Order #1001 [Pizza + Extra Cheese + Extra Sauce + Drink] changed from 'Placed' to 'Preparing'.
+  Status updated successfully. Current status: Preparing
+
+--- Track Order #1001 ---
+Current status: Preparing
+Next valid step: move to 'Out for Delivery'.
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 2
+  [Notification -> Customer] Hi Demo Customer, your order #1001 (Pizza + Extra Cheese + Extra Sauce + Drink) is now 'Out for Delivery'.
+  [Notification -> Kitchen ] Order #1001 [Pizza + Extra Cheese + Extra Sauce + Drink] changed from 'Preparing' to 'Out for Delivery'.
+  Status updated successfully. Current status: Out for Delivery
+
+--- Track Order #1001 ---
+Current status: Out for Delivery
+Next valid step: move to 'Delivered'.
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 3
+  [Notification -> Customer] Hi Demo Customer, your order #1001 (Pizza + Extra Cheese + Extra Sauce + Drink) is now 'Delivered'.
+  [Notification -> Kitchen ] Order #1001 [Pizza + Extra Cheese + Extra Sauce + Drink] changed from 'Out for Delivery' to 'Delivered'.
+  Status updated successfully. Current status: Delivered
+
+--- Track Order #1001 ---
+Current status: Delivered
+The order is complete; no further status changes are possible.
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 0
+
+================ MAIN MENU ================
+Current order: #1001 | Pizza + Extra Cheese + Extra Sauce + Drink | Status: Delivered | PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 5
+
+=============== ORDER #1001 DETAILS ===============
+Meal           : Pizza + Extra Cheese + Extra Sauce + Drink
+Itemised bill  :
+    Pizza                         $10.00
+    + Extra Cheese                 $1.50
+    + Extra Sauce                  $0.75
+    + Drink                        $2.00
+    ------------------------------------
+    TOTAL                         $14.25
+Payment method : Credit/Debit Card
+Payment status : PAID
+Payment result : Card **** **** **** 4242 was charged $14.25. Payment approved (simulated).
+Order status   : Delivered
+Next step      : The order is complete; no further status changes are possible.
+Subscribers    : Customer (Demo Customer), Kitchen
+=================================================
+
+================ MAIN MENU ================
+Current order: #1001 | Pizza + Extra Cheese + Extra Sauce + Drink | Status: Delivered | PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 0
+
+Thank you for using the Online Food Ordering System. Goodbye!

@@ -1,0 +1,441 @@
+==================================================
+     Welcome to Online Food Ordering System
+==================================================
+Please enter your name: Demo Customer
+Hello, Demo Customer! Let's build your order.
+
+================ MAIN MENU ================
+No meal selected yet.
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 9
+  [!] Invalid option "9". Please enter a number between 0 and 7.
+Select an option: hello
+  [!] Invalid option "hello". Please enter a number between 0 and 7.
+Select an option: 2
+  [!] Please choose a meal first (option 1).
+
+================ MAIN MENU ================
+No meal selected yet.
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 6
+  [!] There is no confirmed order to track. Confirm an order first (option 4).
+
+================ MAIN MENU ================
+No meal selected yet.
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 1
+
+--- Choose Meal ---
+  1. Burger ($8.50)
+  2. Pizza  ($10.00)
+  0. Back
+Your choice: 1
+  Selected: Burger - $8.50
+
+================ MAIN MENU ================
+Meal in progress: Burger | Subtotal: $8.50 | Payment: not selected
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 2
+
+--- Customize Meal ---
+Current: Burger | Subtotal: $8.50
+  1. Add Cheese (+$1.50)
+  2. Add Sauce  (+$0.75)
+  3. Add Drink  (+$2.00)
+  4. Finish Customization
+Your choice: 1
+  Added Extra Cheese.
+
+--- Customize Meal ---
+Current: Burger + Extra Cheese | Subtotal: $10.00
+  1. Add Cheese (+$1.50)
+  2. Add Sauce  (+$0.75)
+  3. Add Drink  (+$2.00)
+  4. Finish Customization
+Your choice: 1
+  Added Extra Cheese.
+
+--- Customize Meal ---
+Current: Burger + Extra Cheese + Extra Cheese | Subtotal: $11.50
+  1. Add Cheese (+$1.50)
+  2. Add Sauce  (+$0.75)
+  3. Add Drink  (+$2.00)
+  4. Finish Customization
+Your choice: 1
+  Added Extra Cheese.
+
+--- Customize Meal ---
+Current: Burger + Extra Cheese + Extra Cheese + Extra Cheese | Subtotal: $13.00
+  1. Add Cheese (+$1.50)
+  2. Add Sauce  (+$0.75)
+  3. Add Drink  (+$2.00)
+  4. Finish Customization
+Your choice: 3
+  Added Drink.
+
+--- Customize Meal ---
+Current: Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Subtotal: $15.00
+  1. Add Cheese (+$1.50)
+  2. Add Sauce  (+$0.75)
+  3. Add Drink  (+$2.00)
+  4. Finish Customization
+Your choice: 4
+  Customization finished: Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink = $15.00
+
+================ MAIN MENU ================
+Meal in progress: Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Subtotal: $15.00 | Payment: not selected
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 4
+  [!] Please select a payment method first (option 3).
+
+================ MAIN MENU ================
+Meal in progress: Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Subtotal: $15.00 | Payment: not selected
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 3
+
+--- Select Payment Method ---
+  1. Credit/Debit Card
+  2. Cash on Delivery
+  3. Digital Wallet
+  0. Back
+Your choice: 3
+Enter your wallet ID or phone number: wallet-test-01
+Enter the wallet balance for this simulation: 10
+  Payment method selected: Digital Wallet
+
+================ MAIN MENU ================
+Meal in progress: Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Subtotal: $15.00 | Payment: Digital Wallet
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 4
+  Order #1001 created for Demo Customer: Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Total: $15.00 | Status: Placed
+  Subscribed to status updates: Customer and Kitchen.
+  Processing payment of $15.00 via Digital Wallet...
+  [Payment FAILED] Insufficient wallet balance: wallet wallet-test-01 has $10.00 but the order costs $15.00.
+  Select another payment method (option 3) and confirm again (option 4).
+
+================ MAIN MENU ================
+Current order: #1001 | Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Status: Placed | NOT PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 6
+
+--- Track Order #1001 ---
+Current status: Placed
+Next valid step: move to 'Preparing' (requires a completed payment).
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 1
+  [Rejected] Invalid transition: order #1001 cannot start preparing because the payment has not been completed.
+
+--- Track Order #1001 ---
+Current status: Placed
+Next valid step: move to 'Preparing' (requires a completed payment).
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 3
+  [Rejected] Invalid transition: cannot mark as delivered an order whose status is 'Placed'. Next valid step: move to 'Preparing' (requires a completed payment).
+
+--- Track Order #1001 ---
+Current status: Placed
+Next valid step: move to 'Preparing' (requires a completed payment).
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 0
+
+================ MAIN MENU ================
+Current order: #1001 | Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Status: Placed | NOT PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 3
+
+--- Select Payment Method ---
+  1. Credit/Debit Card
+  2. Cash on Delivery
+  3. Digital Wallet
+  0. Back
+Your choice: 1
+Enter a 16-digit card number (simulated, e.g. 4242424242424242): 12345
+  [!] Invalid card number: it must contain exactly 16 digits. Payment method not changed.
+
+================ MAIN MENU ================
+Current order: #1001 | Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Status: Placed | NOT PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 3
+
+--- Select Payment Method ---
+  1. Credit/Debit Card
+  2. Cash on Delivery
+  3. Digital Wallet
+  0. Back
+Your choice: 2
+  Payment method selected: Cash on Delivery
+  Use option 4 to retry the payment for order #1001.
+
+================ MAIN MENU ================
+Current order: #1001 | Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Status: Placed | NOT PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 4
+  Processing payment of $15.00 via Cash on Delivery...
+  [Payment OK] Cash on delivery confirmed. Please have $15.00 ready for the courier (simulated).
+  Order #1001 is placed and paid. Use option 6 to track it.
+
+================ MAIN MENU ================
+Current order: #1001 | Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Status: Placed | PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 4
+  [!] Order #1001 has already been paid. Duplicate payment rejected.
+
+================ MAIN MENU ================
+Current order: #1001 | Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Status: Placed | PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 3
+  [!] Order #1001 is already paid. The payment method can no longer be changed.
+
+================ MAIN MENU ================
+Current order: #1001 | Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Status: Placed | PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 6
+
+--- Track Order #1001 ---
+Current status: Placed
+Next valid step: move to 'Preparing' (requires a completed payment).
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 3
+  [Rejected] Invalid transition: cannot mark as delivered an order whose status is 'Placed'. Next valid step: move to 'Preparing' (requires a completed payment).
+
+--- Track Order #1001 ---
+Current status: Placed
+Next valid step: move to 'Preparing' (requires a completed payment).
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 2
+  [Rejected] Invalid transition: cannot send out for delivery an order whose status is 'Placed'. Next valid step: move to 'Preparing' (requires a completed payment).
+
+--- Track Order #1001 ---
+Current status: Placed
+Next valid step: move to 'Preparing' (requires a completed payment).
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 1
+  [Notification -> Customer] Hi Demo Customer, your order #1001 (Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink) is now 'Preparing'.
+  [Notification -> Kitchen ] Order #1001 [Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink] changed from 'Placed' to 'Preparing'.
+  Status updated successfully. Current status: Preparing
+
+--- Track Order #1001 ---
+Current status: Preparing
+Next valid step: move to 'Out for Delivery'.
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 2
+  [Notification -> Customer] Hi Demo Customer, your order #1001 (Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink) is now 'Out for Delivery'.
+  [Notification -> Kitchen ] Order #1001 [Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink] changed from 'Preparing' to 'Out for Delivery'.
+  Status updated successfully. Current status: Out for Delivery
+
+--- Track Order #1001 ---
+Current status: Out for Delivery
+Next valid step: move to 'Delivered'.
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 3
+  [Notification -> Customer] Hi Demo Customer, your order #1001 (Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink) is now 'Delivered'.
+  [Notification -> Kitchen ] Order #1001 [Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink] changed from 'Out for Delivery' to 'Delivered'.
+  Status updated successfully. Current status: Delivered
+
+--- Track Order #1001 ---
+Current status: Delivered
+The order is complete; no further status changes are possible.
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 3
+  [Rejected] Invalid transition: cannot mark as delivered an order whose status is 'Delivered'. The order is complete; no further status changes are possible.
+
+--- Track Order #1001 ---
+Current status: Delivered
+The order is complete; no further status changes are possible.
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 2
+  [Rejected] Invalid transition: cannot send out for delivery an order whose status is 'Delivered'. The order is complete; no further status changes are possible.
+
+--- Track Order #1001 ---
+Current status: Delivered
+The order is complete; no further status changes are possible.
+  1. Move to Preparing
+  2. Move to Out for Delivery
+  3. Move to Delivered
+  0. Back to main menu
+Your choice: 0
+
+================ MAIN MENU ================
+Current order: #1001 | Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Status: Delivered | PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 5
+
+=============== ORDER #1001 DETAILS ===============
+Meal           : Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink
+Itemised bill  :
+    Burger                         $8.50
+    + Extra Cheese                 $1.50
+    + Extra Cheese                 $1.50
+    + Extra Cheese                 $1.50
+    + Drink                        $2.00
+    ------------------------------------
+    TOTAL                         $15.00
+Payment method : Cash on Delivery
+Payment status : PAID
+Payment result : Cash on delivery confirmed. Please have $15.00 ready for the courier (simulated).
+Order status   : Delivered
+Next step      : The order is complete; no further status changes are possible.
+Subscribers    : Customer (Demo Customer), Kitchen
+=================================================
+
+================ MAIN MENU ================
+Current order: #1001 | Burger + Extra Cheese + Extra Cheese + Extra Cheese + Drink | Status: Delivered | PAID
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 7
+  Ready for a new order.
+
+================ MAIN MENU ================
+No meal selected yet.
+  1. Choose Meal
+  2. Customize Meal
+  3. Select Payment Method
+  4. Confirm Order (and pay)
+  5. Display Order Details
+  6. Track Order
+  7. Start a New Order
+  0. Exit
+Select an option: 0
+
+Thank you for using the Online Food Ordering System. Goodbye!
